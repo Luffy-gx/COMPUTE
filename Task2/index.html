@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SecureVault - Password Manager</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="styles.css" />
+  
+</head>
+<body>
+    <div class="container">
+        <h1><i class="fas fa-lock"></i> SecureVault</h1>
+        <p class="subtitle">Your personal, client-side password manager. All data is stored locally in your browser.</p>
+
+        <h2>Add New Password</h2>
+        <div class="add-form">
+            <div class="form-group">
+                <label for="website"><i class="fas fa-globe icon"></i> Website/Service</label>
+                <input type="text" id="website" placeholder="e.g., Google, Bank" required>
+            </div>
+            <div class="form-group">
+                <label for="username"><i class="fas fa-user icon"></i> Username/Email</label>
+                <input type="text" id="username" placeholder="Your account ID" required>
+            </div>
+            <div class="form-group">
+                <label for="password"><i class="fas fa-key icon"></i> Password</label>
+                <div class="password-wrapper">
+                    <input type="password" id="password" placeholder="••••••••••••" required>
+                    <button type="button" class="password-toggle-btn" id="toggle-new-password">
+                        <i class="fas fa-eye"></i>
+                    </button>
+                </div>
+                <button type="button" id="generate-password" class="btn">Generate Password</button>
+            </div>
+            <button type="submit" class="btn btn-primary" onclick="addPasswordEntry()">Save Password</button>
+        </div>
+
+        <h2>Your Saved Passwords</h2>
+        <ul id="password-list" class="password-list">
+            <p id="no-entries-message">No passwords saved yet. Add one above!</p>
+        </ul>
+    </div>
+
+    
+    <script src="script.js"></script>
+</body>
+</html>

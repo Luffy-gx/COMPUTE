@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Avinash Gupta - Portfolio [RETRO.SYS]</title>
+
+  
+  <link href="https://fonts.googleapis.com/css2?family=VT323&family=Press+Start+2P&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="stars-layer" id="starsLayer"></div>
+  <canvas class="matrix-bg" id="gameCanvas"></canvas>
+
+  <nav id="navbar">
+    <div class="nav-container">
+      <div class="logo">AVINASH.<span class="pixel-blue">SYS</span></div>
+      <ul class="nav-links">
+        <li><a href="#home">HOME</a></li>
+        <li><a href="#about">ABOUT</a></li>
+        <li><a href="#skills">SKILLS</a></li>
+        <li><a href="#projects">PROJECTS</a></li>
+        <li><a href="#contact">CONTACT</a></li>
+      </ul>
+      <div class="mobile-menu" aria-label="Toggle navigation menu" role="button" tabindex="0">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <section id="home" class="hero">
+    <div class="terminal">
+      <div class="hero-content">
+        <!-- <div class="ascii-art">
+          ___ __ __ __ / <span class="pixel-red">_ | / /</span> / /_/ /_ __ /
+          __ |/ /__/ __/ ' \ /_/ |_/____/\__/_/_/_/
+        </div> -->
+        <h1 class="pixel-yellow">AVINASH GUPTA</h1>
+        <p class="typing-effect">CSE(DS) STUDENT v2.0</p>
+        <br /><br />
+        <p style="font-size: 1.3rem">>> SYSTEM STATUS: <span class="pixel-red">ONLINE</span></p>
+        <p style="font-size: 1.3rem">>> LOADING PORTFOLIO.EXE...</p>
+        <br />
+        <a href="#about" class="cta-button">INITIALIZE</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="section-border">
+      <h2 class="pixel-blue">ABOUT.<span class="pixel-red">SYS</span></h2>
+      <div class="about-content">
+        <div class="about-text">
+          <p>
+            HELLO! I'M AVINASH, A PASSIONATE SECOND-YEAR STUDENT AT D.J.
+            SANGHVI COLLEGE OF ENGINEERING. CURRENTLY, I'M DIVING DEEP INTO
+            THE WORLD OF COMPUTER SCIENCE, SPECIALIZING IN TWO KEY AREAS:
+            FULL-STACK WEB DEVELOPMENT AND COMPETITIVE PROGRAMMING.
+          </p>
+
+          <p>
+            I LOVE THE CHALLENGE OF TURNING COMPLEX LOGIC INTO EFFICIENT CODE.
+            ON THE DEVELOPMENT SIDE, I'M FOCUSED ON LEARNING HOW TO MAKE WEBSITES.
+            ON THE COMPETITIVE PROGRAMMING SIDE, I SHARPEN MY PROBLEM-SOLVING SKILLS
+            DAILY BY TACKLING ALGORITHMIC CHALLENGES. I AM CURRENTLY A
+            <span style="color: rgb(63, 255, 5)">PUPIL</span> ON CODEFORCES
+            AND 2⭐ ON CODECHEF.
+          </p>
+        </div>
+        <div class="retro-screen">
+          <p style="font-size: 1.5rem; margin-bottom: 1rem">╔════════════════╗</p>
+          <p style="font-size: 1.3rem">NAME: <span class="pixel-yellow">AVINASH GUPTA</span></p>
+          <p style="font-size: 1.3rem">STATUS: <span class="pixel-red">ONLINE</span></p>
+          <p style="font-size: 1.3rem">ROLE: <span class="pixel-blue">STUDENT</span></p>
+          <p style="font-size: 1.3rem">YEAR: SY</p>
+          <p style="font-size: 1.3rem">LOCATION: <span class="pixel-yellow">CYBER_SPACE</span></p>
+          <div class="loading-bar"></div>
+          <p style="font-size: 1.5rem; margin-top: 1rem">╚════════════════╝</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="section">
+    <div class="section-border">
+      <h2 class="pixel-blue">SKILLS.<span class="pixel-red">DAT</span></h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <div class="skill-icon pixel-red">▓▓</div>
+          <h3 class="pixel-yellow">FRONTEND.EXE</h3>
+          <p>HTML | CSS | JAVASCRIPT</p>
+          <p style="font-size: 1rem; margin-top: 1rem">LEVEL: <span class="pixel-red">███████░░░░ 75%</span></p>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon pixel-blue">▒▒</div>
+          <h3 class="pixel-yellow">BACKEND.SYS</h3>
+          <p>NODE.JS | MONGODB | DATABASE MGMT</p>
+          <p style="font-size: 1rem; margin-top: 1rem">LEVEL: <span class="pixel-blue">█████░░░░░░ 50%</span></p>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon pixel-yellow">░░</div>
+          <h3 class="pixel-yellow">DESIGN.BIN</h3>
+          <p>UI/UX | FIGMA</p>
+          <p style="font-size: 1rem; margin-top: 1rem">LEVEL: <span class="pixel-yellow">█████░░░░ 65%</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="section">
+    <div class="section-border">
+      <h2 class="pixel-red">PROJECTS.<span class="pixel-yellow">DIR</span></h2>
+      <div class="projects-grid">
+        <div class="project-card">
+          <div class="project-image pixel-yellow">🛠️</div>
+          <div class="project-content">
+            <h3 class="pixel-yellow">RESTFUL CRUD API SERVICE.<span class="pixel-blue">V1</span></h3>
+            <p>A FULLY FUNCTIONAL **RESTFUL API** BUILT WITH **NODE.JS, EXPRESS, AND MONGODB**. SUPPORTS ALL CREATE, READ, UPDATE, AND DELETE (CRUD) OPERATIONS FOR MANAGING A RESOURCE DATABASE EFFICIENTLY</p>
+            <!-- <a href="#" class="project-link">VIEW_PROJECT</a> -->
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-image pixel-blue">✅</div>
+          <div class="project-content">
+            <h3 class="pixel-yellow"> TO-DO LIST<span class="pixel-blue">.WEB APP</span></h3>
+            <p>MINIMALIST TASK MANAGEMENT TOOL BUILT USING **HTML, CSS, AND VANILLA JAVASCRIPT**. FEATURES INCLUDE LOCAL STORAGE PERSISTENCE, DYNAMIC ITEM ADDING/DELETING, AND FILTERING TASKS.</p>
+            <!-- <a href="#" class="project-link">VIEW_PROJECT</a> -->
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-image pixel-red">☁️</div>
+          <div class="project-content">
+            <h3 class="pixel-yellow">DYNAMIC WEATHER.<span class="pixel-blue">PRO</span></h3>
+            <p>A SINGLE-PAGE APPLICATION THAT FETCHES AND DISPLAYS REAL-TIME WEATHER DATA USING A PUBLIC **WEATHER API**.	</p>
+            <!-- <a href="#" class="project-link">VIEW_PROJECT</a> -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <div class="section-border">
+      <h2 class="pixel-yellow">CONTACT.<span class="pixel-red">MSG</span></h2>
+      <div class="contact-content">
+        <p style="margin-bottom: 3rem; font-size: 1.5rem">ESTABLISH CONNECTION? <span class="pixel-blue">LET'S COLLABORATE</span> ON YOUR NEXT PROJECT!</p>
+
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <label for="name">USERNAME</label>
+            <input type="text" id="name" name="name" placeholder="ENTER_NAME..." required />
+          </div>
+          <div class="form-group">
+            <label for="email">EMAIL_ADDRESS</label>
+            <input type="email" id="email" name="email" placeholder="USER@DOMAIN.COM" required />
+          </div>
+          <div class="form-group">
+            <label for="subject">SUBJECT_LINE</label>
+            <input type="text" id="subject" name="subject" placeholder="ENTER_SUBJECT..." required />
+          </div>
+          <div class="form-group">
+            <label for="message">MESSAGE.TXT</label>
+            <textarea id="message" name="message" rows="5" placeholder="TYPE_MESSAGE_HERE..." required></textarea>
+          </div>
+          <button type="submit" class="submit-btn">TRANSMIT</button>
+        </form>
+
+        <div class="contact-info">
+          <div class="contact-item">
+            <i class="pixel-yellow">📧</i>
+            <p>AVINASH@CYBER.NET</p>
+          </div>
+          <div class="contact-item">
+            <i class="pixel-blue">📱</i>
+            <p>555-CYBER-1337</p>
+          </div>
+          <div class="contact-item">
+            <i class="pixel-red">📍</i>
+            <p>CYBER_CITY_01</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>
+      &copy; <span class="pixel-yellow">2025</span> AVINASH GUPTA. ALL RIGHTS RESERVED.
+      <span class="pixel-blue">INITIALIZATION COMPLETE.</span>
+    </p>
+  </footer>
+
+  <!-- Link to external JS -->
+  <script src="script.js"></script>
+</body>
+</html>
